@@ -1,0 +1,169 @@
+{
+  "provenance": "TAIFEX, Taiwan, FSC, 2002-2017. Modified. OGDL 1.0. See DATA_NOTICE.md",
+  "archive_sha256": "6ebcbdc5f17789a506be4df600c83086f57fb6041b81a6d38f1cdde9f020e90e",
+  "tx_sha256": "417b9895c9c347c6ed9110f59d961174117267b75262fc08e95450c543f52576",
+  "rows": 405267,
+  "dates": 3946,
+  "sources": [
+    {
+      "file": "fut2002.zip",
+      "url": "https://www.taifex.com.tw/cht/3/futDataDown?down_type=2&his_year=2002",
+      "sha256": "e439c786c4edb26a5ecc3b2b94a9fa8c068c4af0291014fa1869ff517edaee11"
+    },
+    {
+      "file": "opt2002.zip",
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=2&his_year=2002",
+      "sha256": "1d3c92148106a2e7b28e0f4a44be69fbdb9e6676968632f95eea7730d8f2ef1e"
+    },
+    {
+      "file": "fut2003.zip",
+      "url": "https://www.taifex.com.tw/cht/3/futDataDown?down_type=2&his_year=2003",
+      "sha256": "8a16ba68782fb9a25a61d65a862efa8418010558ce4c72e0f2a083872b9afbee"
+    },
+    {
+      "file": "opt2003.zip",
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=2&his_year=2003",
+      "sha256": "41e124e0fd7f26062b61da8a3263478eb39c9471486e7585730e3961a32f2dc4"
+    },
+    {
+      "file": "fut2004.zip",
+      "url": "https://www.taifex.com.tw/cht/3/futDataDown?down_type=2&his_year=2004",
+      "sha256": "451641b6ff52d73b44d60404f59813a968141d7d898232de7c4411dd4b6e2697"
+    },
+    {
+      "file": "opt2004.zip",
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=2&his_year=2004",
+      "sha256": "dd67ecbdbb4f83f7127799bdfafd2304e967dd46d0f3f4a5805f5643974539f7"
+    },
+    {
+      "file": "fut2005.zip",
+      "url": "https://www.taifex.com.tw/cht/3/futDataDown?down_type=2&his_year=2005",
+      "sha256": "014e8ac194cdffc6475bbf90e128a8d2164ebdd78bcf21f16f8d7fdb240b5ec7"
+    },
+    {
+      "file": "opt2005.zip",
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=2&his_year=2005",
+      "sha256": "cf3f474fcb5787e63fa6f186b8787879849ddee67d501c59911c302b67ddf7be"
+    },
+    {
+      "file": "fut2006.zip",
+      "url": "https://www.taifex.com.tw/cht/3/futDataDown?down_type=2&his_year=2006",
+      "sha256": "49752e6c6539ac23b2c21bd45c3ab278b64b091b0da23798557e6ede4dbf59d8"
+    },
+    {
+      "file": "opt2006.zip",
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=2&his_year=2006",
+      "sha256": "c309545ef22cbdc351527b0db50e6f7e1f5226cd4095ddb5b413b1263f5c73c7"
+    },
+    {
+      "file": "fut2007.zip",
+      "url": "https://www.taifex.com.tw/cht/3/futDataDown?down_type=2&his_year=2007",
+      "sha256": "64f0d6b4ffd4a9fb021ec19bf21eb335b0dfc4e9977402bd2a6b487e77969587"
+    },
+    {
+      "file": "opt2007.zip",
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=2&his_year=2007",
+      "sha256": "332efaea9420ca2fd30cfce8e9a0e9e6d6ede8391f73bb0dd619b7d13f43f6cb"
+    },
+    {
+      "file": "fut2008.zip",
+      "url": "https://www.taifex.com.tw/cht/3/futDataDown?down_type=2&his_year=2008",
+      "sha256": "f24d3b832c0320d849c44e46ff99594058a574ba313d651e2285ec8307d55f9b"
+    },
+    {
+      "file": "opt2008.zip",
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=2&his_year=2008",
+      "sha256": "74253413c42a9d39bf5aee750f0abe5e6480ddf2aba35bbb860a993eccbfa969"
+    },
+    {
+      "file": "fut2009.zip",
+      "url": "https://www.taifex.com.tw/cht/3/futDataDown?down_type=2&his_year=2009",
+      "sha256": "cdd57305334b789150ae51ce8f34731836ed559e3e6c5acdbdf5c2fd9da420f7"
+    },
+    {
+      "file": "opt2009.zip",
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=2&his_year=2009",
+      "sha256": "c48de933ec3a9568f990670d79333707af115d1b189d01dfed292f6775c4c841"
+    },
+    {
+      "file": "fut2010.zip",
+      "url": "https://www.taifex.com.tw/cht/3/futDataDown?down_type=2&his_year=2010",
+      "sha256": "6d43b2b12eaedae61659ee97f1ae586135ab89a537605408e7d302a7c9d8623c"
+    },
+    {
+      "file": "opt2010.zip",
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=2&his_year=2010",
+      "sha256": "b6f8018bc6fbb2b3497341a5b3d1bf6c49f63eeb09c2fecaa7d9e89cbca8c338"
+    },
+    {
+      "file": "fut2011.zip",
+      "url": "https://www.taifex.com.tw/cht/3/futDataDown?down_type=2&his_year=2011",
+      "sha256": "fa42bd056c70f4c6e2a2b0b5319c4171b04e1f512e7477bc16a0dccbfaa94304"
+    },
+    {
+      "file": "opt2011.zip",
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=2&his_year=2011",
+      "sha256": "8b91d41d32584540ac150f77ca0cae41f88ba3d710c2fe219549ccc0db4cf61a"
+    },
+    {
+      "file": "fut2012.zip",
+      "url": "https://www.taifex.com.tw/cht/3/futDataDown?down_type=2&his_year=2012",
+      "sha256": "8a22359eac9393b64f2a05d091abe0346ca5dba7d912c6feadda6628b108ab15"
+    },
+    {
+      "file": "opt2012.zip",
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=2&his_year=2012",
+      "sha256": "24b93bccce783dda71d5226c9575e840cc0c5b2bfb5aab089db666a2b3de2185"
+    },
+    {
+      "file": "fut2013.zip",
+      "url": "https://www.taifex.com.tw/cht/3/futDataDown?down_type=2&his_year=2013",
+      "sha256": "dd86f0510f75ae86841795093a08a1ffa5024d36c7b93aca26c0bdce5b5aa5c0"
+    },
+    {
+      "file": "opt2013.zip",
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=2&his_year=2013",
+      "sha256": "54c71420b3bbf80079b393bc9de14263dfce934f37b33e0559b31ade02b1d9be"
+    },
+    {
+      "file": "fut2014.zip",
+      "url": "https://www.taifex.com.tw/cht/3/futDataDown?down_type=2&his_year=2014",
+      "sha256": "17cb148716f3fc9b5559ee647e448885b5d857bb649ee97591885a542d7d223e"
+    },
+    {
+      "file": "opt2014.zip",
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=2&his_year=2014",
+      "sha256": "52ace81cc6b9dc670fc39d03acb4e364fdcf8d82a54f653f225e70de17672b2b"
+    },
+    {
+      "file": "fut2015.zip",
+      "url": "https://www.taifex.com.tw/cht/3/futDataDown?down_type=2&his_year=2015",
+      "sha256": "cb7b3451b292d434b0f05b9e975b0ed47c18d9f84144033190793d95d503f4aa"
+    },
+    {
+      "file": "opt2015.zip",
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=2&his_year=2015",
+      "sha256": "544506e8ce815670356ba05a8b1a4836e8c4440ee40838273d072f8884790329"
+    },
+    {
+      "file": "fut2016.zip",
+      "url": "https://www.taifex.com.tw/cht/3/futDataDown?down_type=2&his_year=2016",
+      "sha256": "77a69a7305e3ddfa3f953a05d3a4a719c31fa28e4b65cbdc2f0c2513a15ff59c"
+    },
+    {
+      "file": "opt2016.zip",
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=2&his_year=2016",
+      "sha256": "9ab9a9e555934de31ccd26cf1eed278507d885e4527a4b55b529f9033c2978a7"
+    },
+    {
+      "file": "fut2017.zip",
+      "url": "https://www.taifex.com.tw/cht/3/futDataDown?down_type=2&his_year=2017",
+      "sha256": "3e429dfb8a9b12e6ed5e1d61444df85cd39cc0d6d1725a3c800dab3cf4955fee"
+    },
+    {
+      "file": "opt2017.zip",
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=2&his_year=2017",
+      "sha256": "d212b6dd963e5e60064a965f16c1dcf5b3557ff7690f5635ca85eb0d6909eb88"
+    }
+  ]
+}

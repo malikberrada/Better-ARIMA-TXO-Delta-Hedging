@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 366" width="980" height="366" role="img" aria-labelledby="title desc">
+<title id="title">One-session hedge RMSE reduction on TAIFEX</title>
+<desc id="desc">Points show gains over Black-76 and the adapted Hull–White hedge. Bars give 95% bootstrap intervals. Both tests pass for the historical period. The recent period is exploratory.</desc>
+<rect width="980" height="366" fill="#f6f9fc" rx="12"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="24" y="37" fill="#132d44" font-size="23" font-weight="700" text-anchor="start">Reduction in one-session hedge RMSE</text>
+<text x="24" y="63" fill="#435e71" font-size="15" font-weight="400" text-anchor="start">Liquid TXO pairs  /  Before costs  /  Positive values favor the adaptive hedge</text>
+<text x="24" y="100" fill="#435e71" font-size="12" font-weight="700" text-anchor="start">PERIOD</text>
+<text x="162" y="100" fill="#435e71" font-size="12" font-weight="700" text-anchor="start">BENCHMARK</text>
+<text x="807" y="100" fill="#435e71" font-size="12" font-weight="700" text-anchor="end">GAIN</text>
+<text x="948" y="100" fill="#435e71" font-size="12" font-weight="700" text-anchor="end">HOLM p</text>
+<path d="M303 110V300" stroke="#859aaa" stroke-width="1.5"/>
+<text x="303" y="100" fill="#435e71" font-size="13" font-weight="400" text-anchor="middle">0%</text>
+<path d="M405 110V300" stroke="#d4e0ea" stroke-width="1.5"/>
+<text x="405" y="100" fill="#435e71" font-size="13" font-weight="400" text-anchor="middle">3%</text>
+<path d="M507 110V300" stroke="#d4e0ea" stroke-width="1.5"/>
+<text x="507" y="100" fill="#435e71" font-size="13" font-weight="400" text-anchor="middle">6%</text>
+<path d="M609 110V300" stroke="#d4e0ea" stroke-width="1.5"/>
+<text x="609" y="100" fill="#435e71" font-size="13" font-weight="400" text-anchor="middle">9%</text>
+<path d="M711 110V300" stroke="#d4e0ea" stroke-width="1.5"/>
+<text x="711" y="100" fill="#435e71" font-size="13" font-weight="400" text-anchor="middle">12%</text>
+<path d="M24 110H952 M24 205H952 M24 300H952" stroke="#d4e0ea"/>
+<text x="24" y="147" fill="#132d44" font-size="14" font-weight="700" text-anchor="start">2008–2017</text>
+<text x="24" y="171" fill="#435e71" font-size="14" font-weight="400" text-anchor="start">Transfer test</text>
+<text x="162" y="144" fill="#132d44" font-size="15" font-weight="400" text-anchor="start">Black-76</text>
+<path d="M420.05 139H712.37 M420.05 133v12 M712.37 133v12" stroke="#006e66" stroke-width="3"/>
+<circle cx="583.68" cy="139" r="7.5" fill="#006e66" stroke="#fff" stroke-width="2"/>
+<text x="807" y="144" fill="#006e66" font-size="16" font-weight="700" text-anchor="end">8.26%</text>
+<text x="948" y="144" fill="#132d44" font-size="16" font-weight="400" text-anchor="end">0.0084</text>
+<text x="162" y="182" fill="#132d44" font-size="15" font-weight="400" text-anchor="start">Hull–White</text>
+<path d="M394.74 177H566.8 M394.74 171v12 M566.8 171v12" stroke="#006e66" stroke-width="3"/>
+<circle cx="490.22" cy="177" r="7.5" fill="#006e66" stroke="#fff" stroke-width="2"/>
+<text x="807" y="182" fill="#006e66" font-size="16" font-weight="700" text-anchor="end">5.51%</text>
+<text x="948" y="182" fill="#132d44" font-size="16" font-weight="400" text-anchor="end">0.0040</text>
+<text x="24" y="242" fill="#132d44" font-size="14" font-weight="700" text-anchor="start">2024–Nov 2026</text>
+<text x="24" y="266" fill="#435e71" font-size="14" font-weight="400" text-anchor="start">Exploratory</text>
+<text x="162" y="239" fill="#132d44" font-size="15" font-weight="400" text-anchor="start">Black-76</text>
+<path d="M322.59 234H715.53 M322.59 228v12 M715.53 228v12" stroke="#355cb3" stroke-width="3"/>
+<circle cx="533.91" cy="234" r="7.5" fill="#355cb3" stroke="#fff" stroke-width="2"/>
+<text x="807" y="239" fill="#355cb3" font-size="16" font-weight="700" text-anchor="end">6.79%</text>
+<text x="948" y="239" fill="#132d44" font-size="16" font-weight="400" text-anchor="end">0.0553</text>
+<text x="162" y="277" fill="#132d44" font-size="15" font-weight="400" text-anchor="start">Hull–White</text>
+<path d="M366.24 272H622.75 M366.24 266v12 M622.75 266v12" stroke="#355cb3" stroke-width="3"/>
+<circle cx="503.19" cy="272" r="7.5" fill="#355cb3" stroke="#fff" stroke-width="2"/>
+<text x="807" y="277" fill="#355cb3" font-size="16" font-weight="700" text-anchor="end">5.89%</text>
+<text x="948" y="277" fill="#132d44" font-size="16" font-weight="400" text-anchor="end">0.0350</text>
+<text x="24" y="326" fill="#435e71" font-size="15" font-weight="400" text-anchor="start">Bars show 95% paired block-bootstrap intervals. The p-values use one-sided HAC tests.</text>
+<text x="24" y="348" fill="#435e71" font-size="15" font-weight="400" text-anchor="start">December 2026 has only 15 dates and is reported separately without inference.</text>
+</g>
+</svg>

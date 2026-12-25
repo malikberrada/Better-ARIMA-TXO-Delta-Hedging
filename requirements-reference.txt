@@ -1,0 +1,3 @@
+# CPython 3.12 runtime used by the corrected CUDA experiment, CPU subset.
+# For GPU support use requirements/cuda.txt, which includes the CPU subset.
+-r requirements/cpu.txt

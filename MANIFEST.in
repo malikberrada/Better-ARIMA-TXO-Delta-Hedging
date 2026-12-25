@@ -1,0 +1,10 @@
+include build_install.py audit_hedge.py replay_hedge.py robustness.py DATA_NOTICE.md requirements-reference.txt
+recursive-include docs *.md *.sha256
+recursive-include tests *.py
+recursive-include src/better_arima *.cu *.md *.sha256 *.csv *.gz *.json
+global-exclude *.dll *.pyd *.obj *.lib *.pdb *.so *.a *.o *.whl *.pyc
+include reproduce.py README.fr.md CITATION.cff
+recursive-include reference *.json *.csv *.md
+recursive-include requirements *.txt
+recursive-include scripts *.py
+recursive-include docs *.svg

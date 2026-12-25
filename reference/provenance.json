@@ -1,0 +1,53 @@
+{
+  "software": "Better-ARIMA 1.1.0",
+  "date": "2026-12-25",
+  "platform": "Windows x86-64",
+  "python": "CPython 3.12",
+  "device": "cuda",
+  "workers": 12,
+  "bootstrap": 19999,
+  "native_test": {
+    "status": "PASS",
+    "backend": "cuda",
+    "gpu_arch": 86,
+    "fallback": "",
+    "max_abs_error": {
+      "0": 3.552713678800501e-14,
+      "1": 3.552713678800501e-14,
+      "2": 2.1316282072803006e-09,
+      "3": 7.105427357601002e-15,
+      "4": 4.547473508864641e-13,
+      "5": 2.220446049250313e-16
+    }
+  },
+  "panels": {
+    "2002-2017": {
+      "rows": 405267,
+      "sources": 32,
+      "sha256": {
+        "quotes": "6ebcbdc5f17789a506be4df600c83086f57fb6041b81a6d38f1cdde9f020e90e",
+        "futures": "417b9895c9c347c6ed9110f59d961174117267b75262fc08e95450c543f52576"
+      }
+    },
+    "2018-2026-11": {
+      "rows": 487280,
+      "sources": 38,
+      "sha256": {
+        "quotes": "dca52cec38dfd3d13fb008ff48e25c1d5a270f60d5599d8c59a5588d66129720",
+        "futures": "aad07897267a9e01770c8508ec812ce8a827096e3d0d29b54737d288f88f31fd"
+      }
+    },
+    "2026-12-01-22": {
+      "rows": 11737,
+      "sources": 2,
+      "sha256": {
+        "quotes": "1315f234eb3a3cfab6ce63acbadcc6eb3ed290854770d1db07b2ba49508ebe50",
+        "futures": "00035f96de33dabfb8eb3fc85b94a9eec133ad6be8b40c23a574fa2974aacf5b"
+      }
+    }
+  },
+  "source_sha256": {
+    "corrected_results_zip": "74f606c90088bc6f9c57d99b336c0ad084a1e802205ac2e66a2ef5a95e4b128b",
+    "corrected_audit_json": "35f4c7d54a1d2fb36d56086b791d3c5aef86f77d09485f522589e5d7b1a8811e"
+  }
+}

@@ -1,0 +1,16 @@
+# Frozen files must retain their exact bytes across Windows and Linux.
+* text=auto eol=lf
+*.py text eol=lf
+*.cu text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.sha256 text eol=lf
+*.svg text eol=lf
+*.yml text eol=lf
+*.cff text eol=lf
+*.toml text eol=lf
+*.csv -text
+*.gz binary
+
+reference/**/*.csv text eol=lf

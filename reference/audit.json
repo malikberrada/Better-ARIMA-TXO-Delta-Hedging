@@ -1,0 +1,156 @@
+{
+  "historical": {
+    "result": "PASS",
+    "dates": 2435,
+    "liquid_dates": 2429,
+    "pairs": 58869,
+    "rmse": {
+      "adaptive": 9.035441157453402,
+      "black": 9.848446592594279,
+      "hw": 9.561964840444686
+    },
+    "gain_pct": {
+      "black": 8.25516417738642,
+      "hw": 5.506438182707196
+    },
+    "p_one_sided_holm": [
+      0.008402001693211321,
+      0.003957818079775603
+    ],
+    "p_two_sided_holm_diagnostic": [
+      0.016804003386422642,
+      0.007915636159551206
+    ],
+    "ci95": [
+      [
+        3.4425274999556033,
+        12.040211481828127
+      ],
+      [
+        2.698145689369156,
+        7.758812619747208
+      ]
+    ],
+    "reference_order": [
+      "black",
+      "hw"
+    ],
+    "largest3_black": {
+      "opening_dates": [
+        20150821,
+        20110804,
+        20110818
+      ],
+      "reference_sse_pct": 22.578757746758875,
+      "gain_omitting_three_pct": 5.122299476946757
+    },
+    "largest3_hw": {
+      "opening_dates": [
+        20150821,
+        20110804,
+        20080213
+      ],
+      "reference_sse_pct": 19.349045512763514,
+      "gain_omitting_three_pct": 4.081133394803926
+    },
+    "positive_years": [
+      8,
+      10
+    ],
+    "years": 10,
+    "min_excluding_year": [
+      6.055951658194192,
+      4.400446564743121
+    ],
+    "min_excluding_day": [
+      6.93844097060431,
+      4.84776957327655
+    ],
+    "legacy": null
+  },
+  "recent": {
+    "result": "PASS",
+    "dates": 689,
+    "liquid_dates": 686,
+    "pairs": 17821,
+    "rmse": {
+      "adaptive": 60.86709592325885,
+      "black": 65.30211250264233,
+      "hw": 64.67520174398895
+    },
+    "gain_pct": {
+      "black": 6.791536153143618,
+      "hw": 5.888046296019511
+    },
+    "p_one_sided_holm": [
+      0.05527761956126414,
+      0.035046065645158025
+    ],
+    "p_two_sided_holm_diagnostic": [
+      0.11055523912252828,
+      0.07009213129031605
+    ],
+    "ci95": [
+      [
+        0.5761659131720368,
+        12.133142886089336
+      ],
+      [
+        1.8599682913188975,
+        9.404290412009653
+      ]
+    ],
+    "reference_order": [
+      "black",
+      "hw"
+    ],
+    "largest3_black": {
+      "opening_dates": [
+        20261113,
+        20261014,
+        20261119
+      ],
+      "reference_sse_pct": 34.50869884054312,
+      "gain_omitting_three_pct": 2.4440282806973412
+    },
+    "largest3_hw": {
+      "opening_dates": [
+        20261014,
+        20261113,
+        20261119
+      ],
+      "reference_sse_pct": 31.586508413504706,
+      "gain_omitting_three_pct": 3.6250358858755605
+    },
+    "positive_years": [
+      3,
+      3
+    ],
+    "years": 3,
+    "min_excluding_year": [
+      2.708511039785244,
+      2.4206058118674045
+    ],
+    "min_excluding_day": [
+      3.7349649287834574,
+      3.6936592122892797
+    ],
+    "legacy": null
+  },
+  "december": {
+    "result": "PASS",
+    "dates": 15,
+    "liquid_dates": 15,
+    "pairs": 624,
+    "rmse": {
+      "adaptive": 87.13178066828914,
+      "black": 101.88631238143287,
+      "hw": 101.02729791804225
+    },
+    "gain_pct": {
+      "black": 14.481367877862771,
+      "hw": 13.75422042963651
+    },
+    "legacy": null
+  }
+}

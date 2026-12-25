@@ -1,0 +1,29 @@
+[build-system]
+requires = [
+    "setuptools>=75.0",
+    "wheel>=0.44",
+    "ziglang==0.13.0; sys_platform == 'win32'",
+]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "better-arima"
+version = "1.1.0"
+description = "Constrained SSVI forecasts, TXO repricing and futures delta hedging with C++ and CUDA"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26,<3", "pandas>=2.1,<3.1", "scipy>=1.11,<2", "clarabel>=0.10,<0.12"]
+
+[project.optional-dependencies]
+cuda = ["nvidia-cuda-nvrtc-cu12==12.9.86"]
+
+[project.scripts]
+better-arima = "better_arima.__main__:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["better_arima"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+better_arima = ["kernels.cu", "DATA_NOTICE.md", "gel.sha256", "protocole-avant-test.md", "data/*.csv", "data/*.gz", "data/*.json", "data/december/*.csv", "data/december/*.gz", "data/december/*.json", "data/historical/*.csv", "data/historical/*.gz", "data/historical/*.json"]

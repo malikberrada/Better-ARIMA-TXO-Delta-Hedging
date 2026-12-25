@@ -1,0 +1,19 @@
+{
+  "provenance": "TAIFEX, Taiwan, FSC, 2018-2026. Modified. OGDL 1.0. See DATA_NOTICE.md",
+  "archive_sha256": "1315f234eb3a3cfab6ce63acbadcc6eb3ed290854770d1db07b2ba49508ebe50",
+  "tx_sha256": "00035f96de33dabfb8eb3fc85b94a9eec133ad6be8b40c23a574fa2974aacf5b",
+  "rows": 11737,
+  "dates": 16,
+  "sources": [
+    {
+      "file": "fut202612.csv",
+      "url": "https://www.taifex.com.tw/cht/3/futDataDown?down_type=1&commodity_id=TX&commodity_id2=&queryStartDate=2026%2F12%2F01&queryEndDate=2026%2F12%2F22",
+      "sha256": "1ad548fb9e8746683245235e9fff03c40ba4e950d267c7bbc2b7d3c6e8df6bda"
+    },
+    {
+      "file": "opt202612.csv",
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&commodity_id2=&queryStartDate=2026%2F12%2F01&queryEndDate=2026%2F12%2F22",
+      "sha256": "fbfadcb09889b1aad96eca457780c7e8e287c79d4bf7709082df66c3bb61eb17"
+    }
+  ]
+}

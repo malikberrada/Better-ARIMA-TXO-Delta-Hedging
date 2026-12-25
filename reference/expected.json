@@ -1,0 +1,315 @@
+{
+  "historical": {
+    "primary": [
+      {
+        "sample": "liquid",
+        "reference": "black",
+        "block": 10,
+        "gain_pct": 8.255164177386408,
+        "low_pct": 3.4425274999555535,
+        "high_pct": 12.040211481828191,
+        "n_valid": 19999,
+        "z_hac": 2.3909683065598197,
+        "p_one_sided": 0.008402001693211321,
+        "p_holm": 0.008402001693211321,
+        "both_criteria": true
+      },
+      {
+        "sample": "liquid",
+        "reference": "hw",
+        "block": 10,
+        "gain_pct": 5.506438182707329,
+        "low_pct": 2.698145689369029,
+        "high_pct": 7.758812619747219,
+        "n_valid": 19999,
+        "z_hac": 2.8815043209451368,
+        "p_one_sided": 0.0019789090398877707,
+        "p_holm": 0.003957818079775541,
+        "both_criteria": true
+      }
+    ],
+    "metrics": [
+      {
+        "sample": "liquid",
+        "model": "black",
+        "pairs": 58869,
+        "dates": 2429,
+        "rmse": 9.848446592594277,
+        "mae": 5.328196558361834,
+        "bias": -0.45670719917826624,
+        "p95": 17.486613923881205
+      },
+      {
+        "sample": "liquid",
+        "model": "hw",
+        "pairs": 58869,
+        "dates": 2429,
+        "rmse": 9.561964840444698,
+        "mae": 5.309495741162123,
+        "bias": -0.3503672282916318,
+        "p95": 16.991377070054064
+      },
+      {
+        "sample": "liquid",
+        "model": "adaptive",
+        "pairs": 58869,
+        "dates": 2429,
+        "rmse": 9.035441157453402,
+        "mae": 5.078828423924163,
+        "bias": -0.41527912879658646,
+        "p95": 16.580673561188576
+      }
+    ],
+    "joint_criteria": true,
+    "config": {
+      "version": "1.1.0",
+      "design_matches": true,
+      "protocol_sha256": "5866ae79585fbda6d50343c457d6e332d218c6fe39be953f47bfb7cee4a09bb9",
+      "panel": "historical",
+      "train_until": 20051230,
+      "from_date": 20080102,
+      "last_exit": 20171229,
+      "eligible": 59956,
+      "matched": 59806,
+      "liquid": 58869,
+      "trading_dates": 2435,
+      "liquid_dates": 2429,
+      "calendar_differences": 2190,
+      "manifest_sha256": [
+        "b555f91e98d38e6f958983c9ba717720e4b55c639b00c029f72b5d56762ea3ad"
+      ],
+      "rule_sha256": "366f49105ac8925b3bca810d61e88dd6d803a584adc38d5936641e4ced162e76",
+      "filter_parameters": [
+        0.0002478027069886106,
+        0.3,
+        0.975,
+        0.998,
+        0.65,
+        0.018,
+        0.81,
+        1.6,
+        0.115,
+        0.004,
+        -0.04,
+        0.04,
+        0.87
+      ],
+      "seed": 20261223,
+      "block": 10,
+      "bootstrap": 19999,
+      "rate": 0.01,
+      "order": 9,
+      "alpha": 0.75
+    },
+    "status": "historical_transfer"
+  },
+  "recent": {
+    "primary": [
+      {
+        "sample": "liquid",
+        "reference": "black",
+        "block": 10,
+        "gain_pct": 6.791536153143596,
+        "low_pct": 0.5761659131720784,
+        "high_pct": 12.133142886089326,
+        "n_valid": 19999,
+        "z_hac": 1.595702460127659,
+        "p_one_sided": 0.055277619561264126,
+        "p_holm": 0.055277619561264126,
+        "both_criteria": false
+      },
+      {
+        "sample": "liquid",
+        "reference": "hw",
+        "block": 10,
+        "gain_pct": 5.8880462960195,
+        "low_pct": 1.8599682913190474,
+        "high_pct": 9.404290412009647,
+        "n_valid": 19999,
+        "z_hac": 2.1078257383578505,
+        "p_one_sided": 0.017523032822578975,
+        "p_holm": 0.03504606564515795,
+        "both_criteria": true
+      }
+    ],
+    "metrics": [
+      {
+        "sample": "liquid",
+        "model": "black",
+        "pairs": 17821,
+        "dates": 686,
+        "rmse": 65.30211250264232,
+        "mae": 33.75299219653341,
+        "bias": 3.8530162453480647,
+        "p95": 127.03783228716736
+      },
+      {
+        "sample": "liquid",
+        "model": "hw",
+        "pairs": 17821,
+        "dates": 686,
+        "rmse": 64.67520174398895,
+        "mae": 33.81768498524124,
+        "bias": 4.707060696596495,
+        "p95": 129.84260672004814
+      },
+      {
+        "sample": "liquid",
+        "model": "adaptive",
+        "pairs": 17821,
+        "dates": 686,
+        "rmse": 60.867095923258866,
+        "mae": 32.50615114272913,
+        "bias": 3.901024320519173,
+        "p95": 119.48490758889386
+      }
+    ],
+    "joint_criteria": false,
+    "config": {
+      "version": "1.1.0",
+      "design_matches": true,
+      "protocol_sha256": "5866ae79585fbda6d50343c457d6e332d218c6fe39be953f47bfb7cee4a09bb9",
+      "panel": "recent",
+      "train_until": 20211230,
+      "from_date": 20240102,
+      "last_exit": 20261130,
+      "eligible": 27081,
+      "matched": 25421,
+      "liquid": 17821,
+      "trading_dates": 689,
+      "liquid_dates": 686,
+      "calendar_differences": 1150,
+      "manifest_sha256": [
+        "44199299f10e9625fe62fa1abb0ab718550ef0374d874358dbd18db21d237f1a"
+      ],
+      "rule_sha256": "366f49105ac8925b3bca810d61e88dd6d803a584adc38d5936641e4ced162e76",
+      "filter_parameters": [
+        0.00012726820385381872,
+        0.72,
+        0.94,
+        0.991,
+        0.65,
+        0.018,
+        0.81,
+        1.6,
+        0.115,
+        0.004,
+        -0.04,
+        0.04,
+        0.87
+      ],
+      "seed": 20261223,
+      "block": 10,
+      "bootstrap": 19999,
+      "rate": 0.01,
+      "order": 9,
+      "alpha": 0.75
+    },
+    "status": "exploratory"
+  },
+  "december": {
+    "primary": [
+      {
+        "sample": "liquid",
+        "reference": "black",
+        "block": 10,
+        "gain_pct": 14.481367877862771,
+        "low_pct": null,
+        "high_pct": null,
+        "n_valid": 0,
+        "z_hac": null,
+        "p_one_sided": null,
+        "p_holm": null,
+        "both_criteria": null
+      },
+      {
+        "sample": "liquid",
+        "reference": "hw",
+        "block": 10,
+        "gain_pct": 13.75422042963651,
+        "low_pct": null,
+        "high_pct": null,
+        "n_valid": 0,
+        "z_hac": null,
+        "p_one_sided": null,
+        "p_holm": null,
+        "both_criteria": null
+      }
+    ],
+    "metrics": [
+      {
+        "sample": "liquid",
+        "model": "black",
+        "pairs": 624,
+        "dates": 15,
+        "rmse": 101.88631238143286,
+        "mae": 74.78586329312361,
+        "bias": 10.408490457588597,
+        "p95": 243.94880399069962
+      },
+      {
+        "sample": "liquid",
+        "model": "hw",
+        "pairs": 624,
+        "dates": 15,
+        "rmse": 101.02729791804224,
+        "mae": 78.00591761188473,
+        "bias": 14.95008056091396,
+        "p95": 210.93335791065383
+      },
+      {
+        "sample": "liquid",
+        "model": "adaptive",
+        "pairs": 624,
+        "dates": 15,
+        "rmse": 87.13178066828914,
+        "mae": 65.67940473315664,
+        "bias": 10.992067606688131,
+        "p95": 176.61647184244185
+      }
+    ],
+    "joint_criteria": null,
+    "config": {
+      "version": "1.1.0",
+      "design_matches": true,
+      "protocol_sha256": "5866ae79585fbda6d50343c457d6e332d218c6fe39be953f47bfb7cee4a09bb9",
+      "panel": "december",
+      "train_until": 20211230,
+      "from_date": 20261201,
+      "last_exit": 20261222,
+      "eligible": 1093,
+      "matched": 1004,
+      "liquid": 624,
+      "trading_dates": 15,
+      "liquid_dates": 15,
+      "calendar_differences": 0,
+      "manifest_sha256": [
+        "44199299f10e9625fe62fa1abb0ab718550ef0374d874358dbd18db21d237f1a",
+        "479b06f8a9fb57e4d8f6e1e9c759f9a29af729985a03004aabbb3871c4c83063"
+      ],
+      "rule_sha256": "366f49105ac8925b3bca810d61e88dd6d803a584adc38d5936641e4ced162e76",
+      "filter_parameters": [
+        0.00012726820385381872,
+        0.72,
+        0.94,
+        0.991,
+        0.65,
+        0.018,
+        0.81,
+        1.6,
+        0.115,
+        0.004,
+        -0.04,
+        0.04,
+        0.87
+      ],
+      "seed": 20261223,
+      "block": 10,
+      "bootstrap": 19999,
+      "rate": 0.01,
+      "order": 9,
+      "alpha": 0.75
+    },
+    "status": "exploratory"
+  }
+}

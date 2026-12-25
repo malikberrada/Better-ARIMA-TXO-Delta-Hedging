@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this software and identify the exact Git commit used in your replication."
+title: "Better-ARIMA-TXO-Delta-Hedging"
+type: software
+authors:
+  - family-names: "Berrada"
+    given-names: "Abdelmalik"
+version: "1.1.0"
+date-released: "2026-12-25"
+keywords:
+  - delta hedging
+  - implied volatility
+  - TAIFEX
+  - ARIMA
+  - SSVI
+  - CUDA
