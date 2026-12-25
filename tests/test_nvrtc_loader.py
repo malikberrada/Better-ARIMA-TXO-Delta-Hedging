@@ -13,7 +13,10 @@ class NVRTCPair(TestCase):
     def setUp(self):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
-        self.root = Path(tmp.name) / "Windows paths & spaces"
+        # Windows TEMP may contain a short 8.3 alias. Compare canonical paths,
+        # while retaining the original temporary path for metadata discovery.
+        temp_root = Path(tmp.name) / "Windows paths & spaces"
+        self.root = temp_root.parent.resolve(strict=True) / temp_root.name
         self.folder = self.root / "nvidia/cuda_nvrtc/bin"
         self.folder.mkdir(parents=True)
         self.alt = self.folder / "nvrtc64_120_0.alt.dll"
@@ -27,7 +30,7 @@ class NVRTCPair(TestCase):
         (metadata / "RECORD").write_text(
             "".join(f.relative_to(self.root).as_posix() + ",,0\n" for f in files)
         )
-        self.dist = PathDistribution(metadata)
+        self.dist = PathDistribution(temp_root / metadata.name)
 
     def test_windows_record_order(self):
         self.assertEqual(self.dist.files[1].name, self.alt.name)
