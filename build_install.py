@@ -140,6 +140,7 @@ def main():
             "requirements-reference.txt",
             "robustness.py",
             "audit_hedge.py",
+            "audit_pricing.py",
             "replay_hedge.py",
             "build_install.py",
             "DATA_NOTICE.md",

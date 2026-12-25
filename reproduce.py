@@ -130,14 +130,27 @@ def check_output(out, device):
     return {"reference_rows": rows, "leave_out_rows": sum(PANELS.values())}
 
 
-def check_pricing(out, device):
+def check_pricing(folder, panel, device):
     """The 1.0.1 console record reports only three decimal places."""
-    ref = read_json(REF / "pricing.json")
-    result = read_json(out / "pricing/summary.json")
+    base = REF / "pricing" / panel
+    ref = read_json(
+        REF / "pricing.json" if panel == "recent" else base / "console.json"
+    )
+    result = read_json(folder / "summary.json")
     cfg = result["config"]
     if cfg["engine"] != device or cfg["auto_reason"]:
         raise ValueError("Unexpected pricing backend")
     compare(ref["config"], {k: cfg[k] for k in ref["config"]}, "pricing.config")
+    snapshot = read_json(base / "diagnostics.json")
+    actual = {
+        k: v for k, v in cfg.items() if k not in ("engine", "auto_reason", "seconds")
+    }
+    compare(snapshot["config"], actual, f"{panel}.pricing.config")
+    compare(
+        snapshot["diagnostics"],
+        read_json(folder / "audit.json"),
+        f"{panel}.pricing.diagnostics",
+    )
     observed = []
     for row in result["comparisons"]:
         if row["sample"] == "liquid" and row["model"] == "opt":
@@ -160,12 +173,13 @@ def reproduce(out, args):
     py = [PY, "-I"]
     ba = [*py, "-m", "better_arima"]
     hardware = ["--device", args.device, "--workers", str(args.workers)]
-    total = 7 + int(args.replay)
+    total = 7 + 3 * int(not args.pricing_only) + int(args.replay)
     phase = 0
     report = {
         "device": args.device,
         "workers": args.workers,
         "replay": args.replay,
+        "pricing_only": args.pricing_only,
         "rtol": RTOL,
         "atol": ATOL,
         "status": "RUNNING",
@@ -198,47 +212,73 @@ def reproduce(out, args):
             "Build, install and verify",
             [sys.executable, "-I", "build_install.py", "--locked", *flags],
         )
-        stage(
-            "Hedge study",
-            [
-                *ba,
-                "hedge-study",
-                *hardware,
-                "--bootstrap",
-                "19999",
-                "--out",
-                out / "study",
-            ],
+        if not args.pricing_only:
+            stage(
+                "Hedge study",
+                [
+                    *ba,
+                    "hedge-study",
+                    *hardware,
+                    "--bootstrap",
+                    "19999",
+                    "--out",
+                    out / "study",
+                ],
+            )
+            stage(
+                "Independent audit",
+                [
+                    *py,
+                    "audit_hedge.py",
+                    "--run",
+                    out / "study",
+                    "--out",
+                    out / "audit.json",
+                ],
+            )
+            stage("Compare with the corrected CUDA reference")
+            report.update(check_output(out, args.device))
+        report["pricing"] = {}
+        for panel, name, extra in (
+            ("recent", "pricing", []),
+            ("december", "pricing_december", ["--december"]),
+        ):
+            folder = out / name
+            stage(
+                f"Pricing | {panel}",
+                [
+                    *ba,
+                    "pricing",
+                    *hardware,
+                    "--grid",
+                    "shared",
+                    "--bootstrap",
+                    "3000",
+                    *extra,
+                    "--out",
+                    folder,
+                ],
+            )
+            audit_file = out / f"{name}_audit.json"
+            stage(
+                f"Independent pricing audit | {panel}",
+                [
+                    *py,
+                    "audit_pricing.py",
+                    "--run",
+                    folder,
+                    "--panel",
+                    panel,
+                    "--out",
+                    audit_file,
+                ],
+            )
+            check_pricing(folder, panel, args.device)
+            report["pricing"][panel] = read_json(audit_file)
+        report["pricing_rows"] = sum(
+            t["metrics"] + t["comparisons"] for t in report["pricing"].values()
         )
-        stage(
-            "Independent audit",
-            [
-                *py,
-                "audit_hedge.py",
-                "--run",
-                out / "study",
-                "--out",
-                out / "audit.json",
-            ],
-        )
-        stage("Compare with the corrected CUDA reference")
-        report.update(check_output(out, args.device))
-        stage(
-            "Separate pricing experiment",
-            [
-                *ba,
-                "run",
-                *hardware,
-                "--grid",
-                "shared",
-                "--bootstrap",
-                "3000",
-                "--out",
-                out / "pricing",
-            ],
-        )
-        check_pricing(out, args.device)
-        report["pricing_rows"] = 3
+        report["console_rows"] = 6
         env["BA_TEST_RUN"] = str(out / "pricing")
         stage(
             "Unit and integration tests",
@@ -278,7 +318,13 @@ def main():
         default=0,
         help="Native CPU threads. 0 selects automatically.",
     )
-    cli.add_argument(
+    mode = cli.add_mutually_exclusive_group()
+    mode.add_argument(
+        "--pricing-only",
+        action="store_true",
+        help="Build and audit pricing on both periods without the adaptive hedge study.",
+    )
+    mode.add_argument(
         "--replay",
         action="store_true",
         help="Also replay six dates with future input removed.",

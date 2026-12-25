@@ -25,10 +25,15 @@ jobs:
           architecture: x64
           cache: pip
           cache-dependency-path: requirements/*.txt
-      - name: Compile and check all three panels, legacy pricing and tests
+      - name: Build wheel, audit both pricing periods and all three hedge panels
         run: python reproduce.py --device cpu --workers 2 --out runs/ci
+      - name: Price a TXO using saved factors
+        run: >-
+          ${{ runner.os == 'Windows' && './.venv/Scripts/python.exe' || './.venv/bin/python' }}
+          -I -m better_arima price --run runs/ci/pricing --date 20261130
+          --type put --forward 41284 --strike 41100 --days 16 --device cpu
       - name: Replay six dates using truncated input
         if: runner.os == 'Linux'
         run: .venv/bin/python -I replay_hedge.py --device cpu --workers 2 --run runs/ci/study --out runs/ci/replay
-      - name: Check published chart
+      - name: Check pricing and hedging charts
         run: python scripts/render_results.py --check

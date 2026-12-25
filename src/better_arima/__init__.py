@@ -1,6 +1,6 @@
 """Better-ARIMA. Experimental pricing and delta-hedging research toolkit."""
 
-from .api import fit_ssvi, forecast_book
+from .api import fit_ssvi, forecast_book, price_on_date
 from .backend import Engine
 from .dynamics import martingale
 from .experiment import run
@@ -13,11 +13,12 @@ __all__ = [
     "Engine",
     "audit",
     "fit_ssvi",
+    "forecast_book",
     "hedge_book",
     "hedge_study",
-    "forecast_book",
     "martingale",
     "price",
+    "price_on_date",
     "project_calls",
     "run",
 ]

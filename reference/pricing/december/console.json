@@ -1,0 +1,33 @@
+{
+  "config": {
+    "code_version": "1.1.0",
+    "protocol_version": "1.0.1",
+    "grid_type": "shared",
+    "bootstrap": 3000,
+    "observed": 1004,
+    "liquid": 624
+  },
+  "comparisons": [
+    {
+      "task": "pre",
+      "reference": "iv",
+      "gain_pct": 1.19,
+      "low_pct": -0.372,
+      "high_pct": 4.175
+    },
+    {
+      "task": "cond",
+      "reference": "iv",
+      "gain_pct": 28.851,
+      "low_pct": -3.279,
+      "high_pct": 43.159
+    },
+    {
+      "task": "hedge",
+      "reference": "black",
+      "gain_pct": 4.381,
+      "low_pct": -28.784,
+      "high_pct": 14.676
+    }
+  ]
+}

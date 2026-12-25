@@ -1,0 +1,161 @@
+{
+  "config": {
+    "rate": 0.01,
+    "bootstrap": 3000,
+    "block": 3,
+    "seed": 20261223,
+    "order": 9,
+    "tilt": -4.0,
+    "window": 756,
+    "ridge": 60,
+    "manifest_sha256": "44199299f10e9625fe62fa1abb0ab718550ef0374d874358dbd18db21d237f1a",
+    "n_quotes": 499017,
+    "grid_type": "shared",
+    "test_from": 20261201,
+    "extra_sha256": "479b06f8a9fb57e4d8f6e1e9c759f9a29af729985a03004aabbb3871c4c83063",
+    "correction": {
+      "pre": [
+        -0.17144172750930975,
+        0.31364033841453587,
+        -0.0019162204194156747,
+        -0.0038519383806459814
+      ],
+      "cond": [
+        0.36667509661056896,
+        0.012836498782743292,
+        0.25820750822890437,
+        -0.05252933922520308,
+        0.024182056225441076,
+        -0.031604127022317303,
+        -0.02646348372429687,
+        0.05033315807186821,
+        0.025035786225288206,
+        0.162050592378133
+      ],
+      "hedge": [
+        -0.4126771334461167,
+        0.5539249874746718,
+        -0.06333708054206301,
+        0.00674128812271683,
+        0.06311972184152798
+      ]
+    },
+    "alpha": 0.75,
+    "beta": 0.5,
+    "valid_quotes": 17679,
+    "prob_threshold": 0.09599603880887515,
+    "p": [
+      0.00012726820385381872,
+      0.72,
+      0.94,
+      0.991,
+      0.65,
+      0.018,
+      0.81,
+      1.6,
+      0.115,
+      0.004,
+      -0.04,
+      0.04,
+      0.87
+    ],
+    "first": 20180102,
+    "last": 20261222,
+    "n_sessions": 2183,
+    "n_rollover_fallback": 10,
+    "fit_iv_rmse_median": 0.006740852609141525,
+    "grid_size": 768,
+    "eligible": 1093,
+    "observed": 1004,
+    "liquid": 624,
+    "code_version": "1.1.0",
+    "protocol_version": "1.0.1"
+  },
+  "diagnostics": {
+    "calibration": {
+      "n": 2183,
+      "min_forward_variance": 0.0012250000000000002,
+      "max_abs_rho": 0.975,
+      "max_wing_bound": 1.9038234595825758,
+      "max_butterfly_bound": 2.228282116159133,
+      "violations": 0
+    },
+    "martingale_max_abs_error": 6.661338147750939e-16,
+    "ssvi": {
+      "n": 1620,
+      "min_forward_variance": 0.0800787456963334,
+      "max_abs_rho": 0.550620755803338,
+      "max_wing_bound": 1.5248838036220258,
+      "max_butterfly_bound": 1.4995740292049118,
+      "violations": 0,
+      "conditional": {
+        "n": 15,
+        "min_forward_variance": 0.0800787456963334,
+        "max_abs_rho": 0.550620755803338,
+        "max_wing_bound": 1.5248838036220258,
+        "max_butterfly_bound": 1.4995740292049118,
+        "violations": 0
+      }
+    },
+    "arima": {
+      "n": 1620,
+      "min_forward_variance": 0.09502584058367793,
+      "max_abs_rho": 0.5310745015542756,
+      "max_wing_bound": 1.372901174544139,
+      "max_butterfly_bound": 1.2310685294224788,
+      "violations": 0,
+      "conditional": {
+        "n": 15,
+        "min_forward_variance": 0.09502584058367793,
+        "max_abs_rho": 0.5310745015542756,
+        "max_wing_bound": 1.372901174544139,
+        "max_butterfly_bound": 1.2310685294224788,
+        "violations": 0
+      }
+    },
+    "hybrid": {
+      "n": 1620,
+      "min_forward_variance": 0.083679502743734,
+      "max_abs_rho": 0.6000622463491327,
+      "max_wing_bound": 1.4254155395732222,
+      "max_butterfly_bound": 1.304944354665205,
+      "violations": 0,
+      "conditional": {
+        "n": 15,
+        "min_forward_variance": 0.09522927278191763,
+        "max_abs_rho": 0.5549538590454762,
+        "max_wing_bound": 1.4193619621823226,
+        "max_butterfly_bound": 1.2955936717805423,
+        "violations": 0
+      }
+    },
+    "qp_opt_pre": {
+      "days": 15,
+      "corrected_days": 15,
+      "before_max": 0.0015822421470272525,
+      "after_max": 0.0,
+      "max_price_change": 60.73084656073502
+    },
+    "qp_opt_cond": {
+      "days": 15,
+      "corrected_days": 15,
+      "before_max": 0.0009052386881149444,
+      "after_max": 0.0,
+      "max_price_change": 37.21168010339352
+    },
+    "qp_ablation_pre": {
+      "days": 15,
+      "corrected_days": 15,
+      "before_max": 0.0015739312241716125,
+      "after_max": 0.0,
+      "max_price_change": 60.44034486081728
+    },
+    "qp_ablation_cond": {
+      "days": 15,
+      "corrected_days": 15,
+      "before_max": 0.0009474034104732494,
+      "after_max": 0.0,
+      "max_price_change": 40.56525563383639
+    }
+  }
+}

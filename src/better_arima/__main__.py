@@ -5,7 +5,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from . import __version__, forecast_book, run, hedge_study, hedge_book
+from . import __version__, forecast_book, hedge_book, hedge_study, price_on_date, run
 from .backend import compile_ptx
 from .data import DATA, load, rebuild
 from .verify import benchmark, verify
@@ -55,7 +55,28 @@ def main(argv=None):
     )
     dl.add_argument("--cache", type=Path, required=True)
     dl.add_argument("--out", type=Path, required=True)
-    r = sub.add_parser("run", parents=[core], help="Run the full walk-forward study")
+    quote = sub.add_parser(
+        "price", help="Value one TXO with a saved SSVI surface and report Greeks"
+    )
+    quote.add_argument("--run", dest="run_dir", type=Path, required=True)
+    quote.add_argument(
+        "--date", type=int, required=True, help="Saved calibration date (YYYYMMDD)"
+    )
+    quote.add_argument(
+        "--forward", type=float, required=True, help="Same-expiry TX futures price"
+    )
+    quote.add_argument("--strike", type=float, required=True)
+    quote.add_argument(
+        "--days", type=int, required=True, help="Calendar days to expiry"
+    )
+    quote.add_argument("--type", dest="kind", choices=("call", "put"), required=True)
+    quote.add_argument("--device", choices=("cpu", "cuda"), default="cpu")
+    r = sub.add_parser(
+        "run",
+        aliases=["pricing"],
+        parents=[core],
+        help="Walk-forward pricing (pricing defaults to shared grid, run to local)",
+    )
     r.add_argument("--out", type=Path, required=True)
     r.add_argument("--data", dest="root", type=Path, default=DATA)
     r.add_argument("--rate", type=float, default=0.01)
@@ -69,7 +90,7 @@ def main(argv=None):
     r.add_argument("--window", type=int, default=756)
     r.add_argument("--ridge", type=float, default=60)
     r.add_argument(
-        "--grid", dest="grid_type", choices=["local", "shared"], default="local"
+        "--grid", dest="grid_type", choices=["local", "shared"], default=None
     )
     r.add_argument(
         "--december",
@@ -117,6 +138,11 @@ def main(argv=None):
     f.add_argument("--device", choices=["cpu", "auto", "cuda"], default="auto")
     args = vars(cli.parse_args(argv))
     cmd = args.pop("command")
+    if cmd == "price":
+        print(json.dumps(price_on_date(**args), indent=2, allow_nan=False))
+        return
+    if cmd in ("pricing", "run") and args["grid_type"] is None:
+        args["grid_type"] = "shared" if cmd == "pricing" else "local"
     if cmd == "hedge-study":
         result = hedge_study(**args)
         for panel, data in result.items():
@@ -224,6 +250,7 @@ def main(argv=None):
             args["device"],
             quiet=False,
         )
+        args["out"].parent.mkdir(exist_ok=True, parents=True)
         res.to_csv(args["out"], index=False)
         print(len(res), "rows saved to", args["out"])
         return

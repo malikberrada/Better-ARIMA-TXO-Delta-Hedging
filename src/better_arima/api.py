@@ -11,7 +11,7 @@ from .correction import apply
 from .dynamics import nodes
 from .experiment import benchmarks, predict
 from .progress import Progress
-from .surface import decode, fit_slice
+from .surface import decode, fit_slice, price
 
 
 def forecast_book(
@@ -136,3 +136,44 @@ def fit_ssvi(F, K, T, vol, spread=None, vega=None):
     f, k, t, vol, s, v = a.T
     z, rms = fit_slice(np.column_stack([t, np.log(k / f), vol, s, v]))
     return decode(z), float(rms)
+
+
+def price_on_date(run_dir, date, forward, strike, days, kind, device="cpu"):
+    """Value a European option on the saved date's fitted surface, in index points."""
+    root = Path(run_dir)
+    date = int(str(date).replace("-", ""))
+    if kind not in ("put", "call"):
+        raise ValueError("kind must be call or put")
+    if (
+        not np.isfinite([forward, strike, days]).all()
+        or min(forward, strike, days) <= 0
+        or int(days) != days
+    ):
+        raise ValueError(
+            "Use positive finite futures and strike prices, and whole calendar days"
+        )
+    cfg = json.loads((root / "summary.json").read_text(encoding="utf-8"))["config"]
+    factors = pd.read_csv(root / "factors.csv", float_precision="round_trip")
+    selected = factors.loc[factors.date == date, ["v0", "v1", "v2", "rho", "eta"]]
+    if len(selected) != 1:
+        raise ValueError("Choose a unique calibration date in factors.csv")
+    rate = cfg["rate"]
+    outcome = price(
+        forward,
+        strike,
+        days / 365,
+        1 if kind == "call" else -1,
+        selected.iloc[0].to_numpy(),
+        rate,
+        device,
+    )
+    return {
+        "date": date,
+        "type": kind,
+        "forward": float(forward),
+        "strike": float(strike),
+        "days": int(days),
+        "rate": rate,
+        "units": "index points",
+        **{name: float(value) for name, value in outcome.items()},
+    }

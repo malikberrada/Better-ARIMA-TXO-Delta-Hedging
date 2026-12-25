@@ -1,4 +1,4 @@
-include build_install.py audit_hedge.py replay_hedge.py robustness.py DATA_NOTICE.md requirements-reference.txt
+include build_install.py audit_hedge.py audit_pricing.py replay_hedge.py robustness.py DATA_NOTICE.md requirements-reference.txt
 recursive-include docs *.md *.sha256
 recursive-include tests *.py
 recursive-include src/better_arima *.cu *.md *.sha256 *.csv *.gz *.json

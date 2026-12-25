@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 402" width="980" height="402" role="img" aria-labelledby="title desc">
+<title id="title">Pricing gains compared with fixed implied volatility</title>
+<desc id="desc">The full-sample interval crosses zero before observing the futures price. Conditional repricing has a positive interval, particularly in the stress regime.</desc>
+<rect width="980" height="402" fill="#f6f9fc" rx="12"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="24" y="36" fill="#132d44" font-size="23" font-weight="700" text-anchor="start">Reduction in pricing RMSE versus fixed implied volatility</text>
+<text x="24" y="62" fill="#435e71" font-size="15" font-weight="400" text-anchor="start">TAIFEX index options   /   January 2024 – November 2026   /   Paired 95% block-bootstrap intervals</text>
+<text x="24" y="99" fill="#435e71" font-size="12" font-weight="700" text-anchor="start">LIQUID PAIRS</text>
+<text x="805" y="99" fill="#355cb3" font-size="12" font-weight="700" text-anchor="end">FORECAST</text>
+<text x="950" y="99" fill="#006e66" font-size="12" font-weight="700" text-anchor="end">CONDITIONAL</text>
+<path d="M227.0 110V337" stroke="#d4e0ea" stroke-width="1.5"/>
+<text x="227.0" y="99" fill="#435e71" font-size="13" font-weight="400" text-anchor="middle">-5%</text>
+<path d="M304.0 110V337" stroke="#6d879e" stroke-width="1.5"/>
+<text x="304.0" y="99" fill="#435e71" font-size="13" font-weight="400" text-anchor="middle">0%</text>
+<path d="M381.0 110V337" stroke="#d4e0ea" stroke-width="1.5"/>
+<text x="381.0" y="99" fill="#435e71" font-size="13" font-weight="400" text-anchor="middle">5%</text>
+<path d="M458.0 110V337" stroke="#d4e0ea" stroke-width="1.5"/>
+<text x="458.0" y="99" fill="#435e71" font-size="13" font-weight="400" text-anchor="middle">10%</text>
+<path d="M535.0 110V337" stroke="#d4e0ea" stroke-width="1.5"/>
+<text x="535.0" y="99" fill="#435e71" font-size="13" font-weight="400" text-anchor="middle">15%</text>
+<path d="M612.0 110V337" stroke="#d4e0ea" stroke-width="1.5"/>
+<text x="612.0" y="99" fill="#435e71" font-size="13" font-weight="400" text-anchor="middle">20%</text>
+<path d="M689.0 110V337" stroke="#d4e0ea" stroke-width="1.5"/>
+<text x="689.0" y="99" fill="#435e71" font-size="13" font-weight="400" text-anchor="middle">25%</text>
+<path d="M24 110H952" stroke="#d4e0ea"/>
+<path d="M24 167H952" stroke="#d4e0ea"/>
+<path d="M24 224H952" stroke="#d4e0ea"/>
+<path d="M24 281H952" stroke="#d4e0ea"/>
+<path d="M24 338H952" stroke="#d4e0ea"/>
+<text x="24" y="137" fill="#132d44" font-size="16" font-weight="700" text-anchor="start">All regimes</text>
+<text x="24" y="156" fill="#435e71" font-size="13" font-weight="400" text-anchor="start">17,821 pairs</text>
+<path d="M302.84 130H324.01 M302.84 125v10 M324.01 125v10" stroke="#355cb3" stroke-width="2.5"/>
+<circle cx="313.79" cy="130" r="5.5" fill="#355cb3" stroke="white" stroke-width="1.5"/>
+<text x="805" y="144" fill="#355cb3" font-size="16" font-weight="700" text-anchor="end">+0.64%</text>
+<path d="M370.97 148H584.72 M370.97 143v10 M584.72 143v10" stroke="#006e66" stroke-width="2.5"/>
+<circle cx="480.36" cy="148" r="5.5" fill="#006e66" stroke="white" stroke-width="1.5"/>
+<text x="950" y="144" fill="#006e66" font-size="16" font-weight="700" text-anchor="end">+11.45%</text>
+<text x="24" y="194" fill="#132d44" font-size="16" font-weight="700" text-anchor="start">Normal</text>
+<text x="24" y="213" fill="#435e71" font-size="13" font-weight="400" text-anchor="start">10,611 pairs</text>
+<path d="M291.83 187H335.57 M291.83 182v10 M335.57 182v10" stroke="#355cb3" stroke-width="2.5"/>
+<circle cx="313.59" cy="187" r="5.5" fill="#355cb3" stroke="white" stroke-width="1.5"/>
+<text x="805" y="201" fill="#355cb3" font-size="16" font-weight="700" text-anchor="end">+0.62%</text>
+<path d="M278.34 205H519.72 M278.34 200v10 M519.72 200v10" stroke="#006e66" stroke-width="2.5"/>
+<circle cx="385.68" cy="205" r="5.5" fill="#006e66" stroke="white" stroke-width="1.5"/>
+<text x="950" y="201" fill="#006e66" font-size="16" font-weight="700" text-anchor="end">+5.30%</text>
+<text x="24" y="251" fill="#132d44" font-size="16" font-weight="700" text-anchor="start">Stress</text>
+<text x="24" y="270" fill="#435e71" font-size="13" font-weight="400" text-anchor="start">7,210 pairs</text>
+<path d="M301.36 244H328.45 M301.36 239v10 M328.45 239v10" stroke="#355cb3" stroke-width="2.5"/>
+<circle cx="313.87" cy="244" r="5.5" fill="#355cb3" stroke="white" stroke-width="1.5"/>
+<text x="805" y="258" fill="#355cb3" font-size="16" font-weight="700" text-anchor="end">+0.64%</text>
+<path d="M373.45 262H646.92 M373.45 257v10 M646.92 257v10" stroke="#006e66" stroke-width="2.5"/>
+<circle cx="528.82" cy="262" r="5.5" fill="#006e66" stroke="white" stroke-width="1.5"/>
+<text x="950" y="258" fill="#006e66" font-size="16" font-weight="700" text-anchor="end">+14.60%</text>
+<text x="24" y="308" fill="#132d44" font-size="16" font-weight="700" text-anchor="start">Transitions</text>
+<text x="24" y="327" fill="#435e71" font-size="13" font-weight="400" text-anchor="start">3,129 pairs</text>
+<path d="M307.19 301H358.99 M307.19 296v10 M358.99 296v10" stroke="#355cb3" stroke-width="2.5"/>
+<circle cx="337.38" cy="301" r="5.5" fill="#355cb3" stroke="white" stroke-width="1.5"/>
+<text x="805" y="315" fill="#355cb3" font-size="16" font-weight="700" text-anchor="end">+2.17%</text>
+<path d="M247.53 319H587.21 M247.53 314v10 M587.21 314v10" stroke="#006e66" stroke-width="2.5"/>
+<circle cx="408.06" cy="319" r="5.5" fill="#006e66" stroke="white" stroke-width="1.5"/>
+<text x="950" y="315" fill="#006e66" font-size="16" font-weight="700" text-anchor="end">+6.76%</text>
+<text x="24" y="364" fill="#435e71" font-size="14" font-weight="400" text-anchor="start">The conditional estimate uses the next futures price. The forecast integrates over possible moves.</text>
+<text x="24" y="385" fill="#435e71" font-size="14" font-weight="400" text-anchor="start">Transition dates overlap the normal and stress groups. The subgroup intervals are exploratory.</text>
+</g>
+</svg>
